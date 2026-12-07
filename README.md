@@ -127,6 +127,8 @@ funding a wallet. Report a vulnerability privately, as [SECURITY.md](SECURITY.md
 [Open an issue](https://github.com/nuanu-ai/agent-payment-node/issues/new/choose) for a bug, an installation problem or a
 documentation suggestion. Include the output of `apn --version` and remove secrets. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+Questions about installing or using APN go to the [Nuanu AI Lab community on Discord](https://discord.gg/6PYhvSGhHE). Never share private keys, seed phrases or API tokens there.
+
 ## License
 
 Licensed under the [MIT License](LICENSE).
