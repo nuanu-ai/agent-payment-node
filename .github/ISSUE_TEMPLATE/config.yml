@@ -3,3 +3,6 @@ contact_links:
   - name: Private security report
     url: https://github.com/nuanu-ai/agent-payment-node/security/advisories/new
     about: Report suspected vulnerabilities privately. Do not open a public issue and do not include wallet secrets.
+  - name: Ask the community
+    url: https://discord.gg/6PYhvSGhHE
+    about: Questions about installing or using APN. Never share private keys, seed phrases or API tokens.
