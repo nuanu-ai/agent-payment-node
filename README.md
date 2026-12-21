@@ -1,5 +1,7 @@
 # Agent Payment Node (APN)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nuanu-ai-agent-payment-node-fb235912/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nuanu-ai-agent-payment-node-fb235912)
+
 **Agent Payment Node (APN)** is an open-source, local-first payment runtime and MCP server for AI agents. An agent drives it through the `apn` CLI or a local
 stdio MCP server; a human owner sets the limits and approves payments in a foreground terminal, and x402 purchases run
 inside a policy the owner activated. APN keeps each
